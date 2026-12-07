@@ -1,0 +1,8 @@
+# Known-bad hash list: one hash per line, optional label after it.
+# MD5, SHA-1 and SHA-256 all work. Lines starting with # are comments.
+#
+# EICAR antivirus test file (harmless industry-standard test string)
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f  EICAR-Test-File
+44d88612fea8a8f36de82e1278abb02f  EICAR-Test-File (md5)
+# Fake "malware" in samples/demo_folder (it's just a text file)
+35e55b4fa2cc18528bbe1cedf57244f7588d20758158037e3650cd5a4e4ffe81  Demo.FakeDropper
